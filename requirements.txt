@@ -1,0 +1,13 @@
+speechrecognition
+pyttsx3
+opencv-python
+numpy
+Pillow
+pyautogui
+schedule
+flask
+cryptography
+tensorflow
+scikit-learn
+PyQt5
+requests

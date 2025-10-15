@@ -1,0 +1,15 @@
+tkinter
+speechrecognition
+gtts
+opencv-python
+psutil
+pyautogui
+pyttsx3
+tensorflow
+transformers
+pycaw
+screen-brightness-control
+cryptography
+pillow
+pywin32
+winshell
